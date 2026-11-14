@@ -1,0 +1,23 @@
+amends "package://github.com/jdx/hk/releases/download/v2.11.1/hk@2.11.1#/Config.pkl"
+
+import "package://github.com/jdx/hk/releases/download/v2.11.1/hk@2.11.1#/Builtins.pkl"
+
+steps {
+  ["check-merge-conflict"] = Builtins.check_merge_conflict
+  ["check-added-large-files"] = Builtins.check_added_large_files
+  ["check-executables-have-shebangs"] = Builtins.check_executables_have_shebangs
+  ["check-shebang-scripts-are-executable"] = Builtins.check_shebang_scripts_are_executable
+  ["betterleaks"] = Builtins.betterleaks
+  ["byte-order-marker"] = Builtins.byte_order_marker
+  ["mixed-line-ending"] = Builtins.mixed_line_ending
+  ["newlines"] = Builtins.newlines
+  ["trailing-whitespace"] = (Builtins.trailing_whitespace) {
+    // Two or more trailing spaces are a hard line break in Markdown.
+    exclude = List("**/*.md")
+  }
+  ["mise"] = Builtins.mise
+  ["pkl-format"] = Builtins.pkl_format
+  ["rumdl"] = Builtins.rumdl
+  ["shellcheck"] = Builtins.shellcheck
+  ["shfmt"] = Builtins.shfmt
+}

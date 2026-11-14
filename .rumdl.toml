@@ -1,0 +1,53 @@
+[global]
+# MD013 (line length): a Japanese paragraph is one long line, and wrapping it
+# would put line breaks in the middle of sentences.
+disable = ["MD013"]
+# Rules that are off by default. The ones left off either rewrite text against
+# this repository's conventions or report patterns that are fine here:
+# - MD063 capitalizes headings (`apm` becomes `Apm`).
+# - MD072 sorts frontmatter keys, which puts `description` before `name`.
+# - MD074 is for MkDocs.
+# - MD080 reports the same subheading under two different sections.
+# - MD088 replaces typographic quotes, also inside example sentences.
+# - MD089 puts a space between Japanese and Latin text; the skills use none.
+# - MD096 sorts table rows.
+extend-enable = [
+	"MD060", # table formatting
+	"MD070", # code fence inside a code block with the same fence
+	"MD073", # table of contents between `<!-- toc -->` and `<!-- tocstop -->` out of sync with the headings
+	"MD082", # heading with no content
+	"MD083", # mojibake
+	"MD084", # invisible characters
+	"MD085", # indented paragraph continuation line
+	"MD087", # disable comment that suppresses nothing
+	"MD090", # horizontal rule right before a heading
+	"MD091", # link or image inside an HTML block, where it is shown as typed
+	"MD093", # emphasis in a heading
+	"MD095", # confusable non-ASCII character in a link destination
+]
+
+# Keeps one space around each cell and does not align columns: aligned tables
+# pad every cell, which adds tokens to each SKILL.md.
+[MD060]
+style = "compact"
+
+# A heading that only groups subheadings is not an empty section.
+[MD082]
+allow-parent-headings = true
+
+# Without `strict`, zero-width and bidirectional control characters in body
+# text are not reported. Agents read skills as instructions, and these
+# characters cannot be seen in review. This also removes the zero-width joiner
+# (U+200D) inside a combined emoji, which splits it into its parts.
+[MD084]
+strict = true
+
+# Inline code in a heading is fine; bold and italics are not.
+[MD093]
+code = false
+
+# MD091 reports a link or image right after a tag such as `<example>`. Agents
+# read a skill as plain text, so how such a block renders does not matter there.
+# A skill directory holds more Markdown than SKILL.md, such as `references/`.
+[per-file-ignores]
+"plugins/*/skills/**/*.md" = ["MD091"]

@@ -1,0 +1,17 @@
+min_version = "2026.11.4"
+
+[settings]
+lockfile = true
+
+[tools]
+betterleaks = "1.10.0"
+hk = "2.11.1"
+pkl = "0.33.0"
+rumdl = "0.3.4"
+shellcheck = "0.11.0"
+shfmt = "3.14.1"
+
+[hooks]
+# Runs on every `mise install`, even when all tools are already installed,
+# so a fresh clone is ready after `mise trust && mise install`.
+postinstall = "hk install --mise"
