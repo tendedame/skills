@@ -1,0 +1,11 @@
+{
+	"name": "natural-japanese",
+	"description": "コーディング中の報告や説明、各種の文書作成で、日本語の文章を自然に書くためのプラグインです。",
+	"author": {
+		"name": "tendedame",
+		"url": "https://github.com/tendedame"
+	},
+	"homepage": "https://github.com/tendedame/skills",
+	"repository": "https://github.com/tendedame/skills",
+	"keywords": ["japanese", "writing"]
+}

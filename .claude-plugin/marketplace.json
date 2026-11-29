@@ -1,0 +1,16 @@
+{
+	"$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+	"name": "tendedame-skills",
+	"description": "tendedame skills",
+	"owner": {
+		"name": "tendedame",
+		"url": "https://github.com/tendedame"
+	},
+	"plugins": [
+		{
+			"name": "natural-japanese",
+			"source": "./plugins/natural-japanese",
+			"description": "コーディング中の報告や説明、各種の文書作成で、日本語の文章を自然に書くためのプラグインです。"
+		}
+	]
+}

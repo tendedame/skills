@@ -1,0 +1,20 @@
+{
+	"name": "tendedame-skills",
+	"interface": {
+		"displayName": "tendedame skills"
+	},
+	"plugins": [
+		{
+			"name": "natural-japanese",
+			"source": {
+				"source": "local",
+				"path": "./plugins/natural-japanese"
+			},
+			"policy": {
+				"installation": "AVAILABLE",
+				"authentication": "ON_INSTALL"
+			},
+			"category": "Productivity"
+		}
+	]
+}

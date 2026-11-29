@@ -1,0 +1,21 @@
+{
+	"name": "natural-japanese",
+	"description": "コーディング中の報告や説明、各種の文書作成で、日本語の文章を自然に書くためのプラグインです。",
+	"author": {
+		"name": "tendedame",
+		"url": "https://github.com/tendedame"
+	},
+	"homepage": "https://github.com/tendedame/skills",
+	"repository": "https://github.com/tendedame/skills",
+	"keywords": ["japanese", "writing"],
+	"skills": "./skills/",
+	"interface": {
+		"displayName": "Natural Japanese",
+		"shortDescription": "日本語の文章を自然に書く",
+		"longDescription": "コーディング中の報告や相談から、PRの説明、設計書、チャット、メールまで、AIが書いたと分かる言い回しや読みにくい構成を避けて自然な日本語で書きます。",
+		"developerName": "tendedame",
+		"category": "Productivity",
+		"websiteURL": "https://github.com/tendedame/skills",
+		"defaultPrompt": ["この文章を自然な日本語に直してください。"]
+	}
+}

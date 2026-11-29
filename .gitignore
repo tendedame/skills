@@ -125,3 +125,7 @@ nohup.out
 ### Claude Code
 .claude/settings.local.json
 .claude/worktrees/
+
+### claude plugin eval
+# Each run writes its report here.
+plugins/*/evals/results/

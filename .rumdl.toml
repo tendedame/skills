@@ -51,3 +51,6 @@ code = false
 # A skill directory holds more Markdown than SKILL.md, such as `references/`.
 [per-file-ignores]
 "plugins/*/skills/**/*.md" = ["MD091"]
+# An eval prompt.md body is sent to Claude as the user's message, and a grader
+# body is the judge's rubric, so neither starts with a heading.
+"plugins/*/evals/**/*.md" = ["MD041"]
